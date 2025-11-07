@@ -519,3 +519,91 @@ ul li em {
         padding: 3rem;
     }
 }
+
+/* Updates Timeline Styles */
+
+section.updates {
+  width: 100%;
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0;
+  box-sizing: border-box;
+  display: block;
+  background: #121212;            // <--- MATCHES BODY/page global background
+}
+
+.updates-timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.u-item {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 1.6rem auto;
+}
+
+.u-card {
+  width: 100%;
+  border-radius: 1rem;
+  padding: 1.5rem 2.1rem;
+  box-shadow: none;
+  background: #1f1f1f;                    // Standard dark card background (matches .skills, .lab-cta)
+  border: 1px solid #2a2a2a;
+  color: #e5e5e5;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.u-card p {
+  margin-bottom: 0.95em;
+  margin-top: 0.7em;
+  font-size: 1.08rem;
+  color: #e5e5e5;
+}
+
+.u-status-date {
+  background: #232b22;
+  color: #81e399;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid #1fa164;
+  margin-right: 0.75em;
+  letter-spacing: 0.01em;
+  padding: 0.19em 0.95em;
+  display: inline-block;
+}
+
+.u-title {
+  color: #85bbf2;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.18s;
+  &:hover, &:focus { color: #ffffff;}
+}
+
+.u-pub.neurips { color: #33bec8; }
+.u-pub.acm    { color: #dc8686; }
+.u-pub.iclr   { color: #90e7b8; }
+.u-pub.compass{ color: #bb99ee; }
+.u-pub.ifipiot{ color: #70bffc; }
+
+.u-link {
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.13s;
+  &:hover, &:focus {text-decoration: underline;}
+}
+
+@media (max-width: 1000px) {
+  section.updates { max-width: 98vw; margin: 1.3rem;}
+  .u-item        { max-width: 98vw;}
+  .u-card        { padding: 1rem 0.6rem;}
+}
+

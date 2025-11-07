@@ -490,3 +490,89 @@ ul li em {
         padding: 3rem;
     }
 }
+
+/* Add this CSS to your stylesheet or style block */
+
+section.updates {
+  width: 100%;
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0;
+  box-sizing: border-box;
+  background: #fff; // main white page bg or transparent, matches rest
+  display: block;
+}
+
+.updates-timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.u-item {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 1.6rem auto;
+}
+
+.u-card {
+  width: 100%;
+  border-radius: 1rem;
+  padding: 1.5rem 2.1rem;
+  box-shadow: none;                     // Site cards typically have little/no shadow
+  background: #f7f8fa;                  // Matches other Quarto or info boxes
+  border: 1px solid #e4e6ef;            // Matches all cards' borders
+  color: #232b3b;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+/* Other elements unchanged */
+.u-card p {
+  margin-bottom: 0.95em;
+  margin-top: 0.7em;
+  font-size: 1.08rem;
+  color: #353c4b;
+}
+
+.u-status-date {
+  background: #eaf9f1;
+  color: #2b8142;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid #8bce9a;
+  margin-right: 0.75em;
+  letter-spacing: 0.01em;
+  padding: 0.19em 0.95em;
+  display: inline-block;
+}
+.u-title {
+  color: #395aaa;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.18s;
+  &:hover, &:focus { color: #19335a;}
+}
+.u-pub.neurips { color: #3197a8; }
+.u-pub.acm    { color: #bb6363; }
+.u-pub.iclr   { color: #39b642; }
+.u-pub.compass{ color: #7150c1; }
+.u-pub.ifipiot{ color: #308ec9; }
+.u-link {
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.13s;
+  &:hover, &:focus {text-decoration: underline;}
+}
+@media (max-width: 1000px) {
+  section.updates { max-width: 98vw; margin: 1.3rem;}
+  .u-item        { max-width: 98vw;}
+  .u-card        { padding: 1rem 0.6rem;}
+}
+
+

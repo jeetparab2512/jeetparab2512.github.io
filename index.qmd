@@ -17,40 +17,36 @@ about:
       href: Jeet_Resume.pdf
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/jeet-parab-54a253255/  
+      href: https://www.linkedin.com/in/jeet-parab-54a253255/
     - icon: envelope
       text: Email
       href: mailto:jeetparab2512@gmail.com
 ---
 
-Hi, I’m **Jeet Parab**, currently working as **Technical Lead: Cloud and Data Engineer at HCLTech**, with a passion for **Machine Learning, LLMs, NLP, and Geospatial Analytics**.  
+Hi, I’m **Jeet Parab**, currently working as **Technical Lead: Cloud and Data Engineer at HCLTech**, with a passion for **Machine Learning, LLMs, NLP, and Geospatial Analytics**.
 
-I thrive at the intersection of **research and engineering**, building scalable AI systems that solve real-world problems.  
+I thrive at the intersection of **research and engineering**, building scalable AI systems that solve real-world problems.
 
-During my research internship at the **Sustainability Lab, IIT Gandhinagar**, I co-authored **SentinelKilnDB** (accepted at **NeurIPS 2025, Data & Benchmarks Track**), contributing to:  
-- **Satellite imagery object detection**  
-- **Dataset curation & benchmarking**  
+During my research internship at the **Sustainability Lab, IIT Gandhinagar**, I co-authored **SentinelKilnDB** (accepted at **NeurIPS 2025, Data & Benchmarks Track**), contributing to:
+- **Satellite imagery object detection**
+- **Dataset curation & benchmarking**
 - **Active learning workflows integration**
 
-At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them with **RAG** and **model distillation**, and integrating them with **cloud platforms** for production-ready AI solutions.  
-
----
+At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them with **RAG** and **model distillation**, and integrating them with **cloud platforms** for production-ready AI solutions.
 
 ## Education
 
-- **B.Tech – Computer Science and Engineering**  
+- **B.Tech – Computer Science and Engineering**
   *Indian Institute of Information Technology, Surat* Surat, Gujarat | 2021 – 2025  
   CGPA: **9.03**
 
-- **Higher Secondary Certificate (MSBSHSE)**  
+- **Higher Secondary Certificate (MSBSHSE)**
   *Pace Junior Science College, Thane* Thane, Maharashtra | 2019 – 2021  
   Score: **95.8%**
 
-- **Secondary School Certificate (CBSE)**  
+- **Secondary School Certificate (CBSE)**
   *D.A.V. Public School, Thane* Thane, Maharashtra | 2007 – 2019  
   Score: **96.6%**
-
----
 
 ## Experience
 
@@ -78,7 +74,6 @@ At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them 
   </ul>
 </div>
 
-
 <div class="experience-item">
   <div class="experience-role">Project Intern</div>
   <div class="experience-company">Prodware Solutions, Mumbai, Maharashtra</div>
@@ -89,24 +84,22 @@ At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them 
   </ul>
 </div>
 
----
-
 ## Projects
 
-- **LLM-Based Energy Monitoring System** – Analytics pipeline to answer natural language energy queries with **90%+ accuracy**. Benchmarked five LLMs & optimized prompts.  
-  *[Tech: PyTorch, Hugging Face, Streamlit]*  
+- **LLM-Based Energy Monitoring System** – Analytics pipeline to answer natural language energy queries with **90%+ accuracy**. Benchmarked five LLMs & optimized prompts.
+  *[Tech: PyTorch, Hugging Face, Streamlit]*
 
-- **Signature Verification System** – Hybrid ML + OpenCV system achieving **precision/recall of 0.92** for user signature verification.  
-  *[Tech: Scikit-learn, OpenCV]*  
+- **Signature Verification System** – Hybrid ML + OpenCV system achieving **precision/recall of 0.92** for user signature verification.
+  *[Tech: Scikit-learn, OpenCV]*
 
-- **Crime Monitoring System** – REST-based application with API integration for managing and tracking crime reports.  
-  *[Tech: React, Node.js, AXIOS]*  
+- **Crime Monitoring System** – REST-based application with API integration for managing and tracking crime reports.
+  *[Tech: React, Node.js, AXIOS]*
 
-- **Sentiment-Gender-Bias Analysis** – Empirical study on **gender bias in LLMs**, analyzing sentiment differences across gendered statements.  
-  *[Tech: Python, NLTK, Transformers]*  
+- **Sentiment-Gender-Bias Analysis** – Empirical study on **gender bias in LLMs**, analyzing sentiment differences across gendered statements.
+  *[Tech: Python, NLTK, Transformers]*
 
----
 ## Skills
+
 ::: {.skills}
 <div>
   <div class="skills-category">Programming Languages</div>
@@ -154,8 +147,30 @@ At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them 
 </div>
 :::
 
+## Recent Updates
 
-
-
-
-
+<div class="updates">
+  <ol class="updates-timeline">
+    <li class="u-item">
+      <article class="u-card">
+        <p>
+          <span class="u-status-date">[Accepted · 2025]</span>
+          <a class="u-title u-link" href="https://openreview.net/pdf?id=efGzsxVSEC" target="_blank">
+            SentinelKilnDB: A Large-Scale Dataset and Benchmark for OBB Brick Kiln Detection in South Asia Using Satellite Imagery
+          </a>
+          <a class="u-pub neurips u-link" href="https://neurips.cc/Conferences/2025" target="_blank">
+            NeurIPS 2025 D&B Track
+          </a>.
+        </p>
+        <p>
+          <span class="u-status-date">[Joined · Jul 2025]</span>
+          Joined HCLTech as Technical Lead, Cloud and Data Engineer.
+        </p>
+        <p>
+          <span class="u-status-date">[Graduated · Jul 2025]</span>
+          Graduated from Indian Institute of Information Technology Surat.
+        </p>
+      </article>
+    </li>
+  </ol>
+</div>
