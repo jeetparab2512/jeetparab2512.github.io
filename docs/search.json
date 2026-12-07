@@ -4,7 +4,7 @@
     "href": "readme.html",
     "title": "Jeet Vishwas Parab – Personal Portfolio",
     "section": "",
-    "text": "Welcome to my personal website & portfolio! This site showcases my projects, research work, and professional experience in Machine Learning, LLMs, NLP, and Geospatial Analytics.\n\n\nYou can explore my portfolio online here: My Website\n\n\n\nI am currently a Technical Lead: Cloud & Data Engineer at HCLTech, with a passion for building scalable AI systems that solve real-world problems. My work intersects research and engineering, and I enjoy deploying enterprise-grade LLMs, optimizing them using RAG and model distillation, and integrating them with cloud platforms.\nDuring my research internship at Sustainability Lab, IIT Gandhinagar, I co-authored SentinelKilnDB, accepted at NeurIPS 2025 – Data & Benchmarks Track, contributing to:\n\nSatellite imagery object detection\n\nDataset curation & benchmarking\n\nActive learning workflow integration\n\n\n\n\n\nLLM-Based Energy Monitoring System – NLP analytics pipeline answering natural language energy queries.\n\nSignature Verification System – Hybrid ML + OpenCV system achieving 0.92 precision/recall.\n\nCrime Monitoring System – REST-based application for managing and tracking crime reports.\n\nSentiment-Gender-Bias Analysis – Empirical study on gender bias in LLMs.\n\n(For full project details, visit my website.)\n\n\n\n\nProgramming: Python, C++, C, SQL, PHP, JavaScript, HTML/CSS\n\nML/AI: PyTorch, TensorFlow, Scikit-learn, Hugging Face, Keras, NLTK\n\nTools & Platforms: Git, Docker, Linux, Power BI, Figma, Streamlit, Colab\n\nDomains: LLMs & NLP, Geospatial Analytics, System Design, Web Development\n\n\n\n\nYou can download my resume here: Jeet_Resume.pdf\n\n\n\n\nGitHub: github.com/Jeetuz"
+    "text": "Welcome to my personal website & portfolio! This site showcases my projects, research work, and professional experience in Generative AI, Agentic AI, Computer Vision, Machine Learning, and Geospatial Analytics.\n\n\nYou can explore my portfolio online here: My Website\n\n\n\nI am currently a Technical Lead – GenAI at HCLTech, with a passion for building scalable AI systems that solve real-world problems. My work intersects research and engineering, spanning agentic AI workflows (LangGraph, LangChain, hybrid RAG), enterprise supply-chain analytics (GCP GEAP, Databricks Genie), and 2D/3D computer vision pipelines (Meta SAM3, PointPillars, PV-RCNN, SECOND).\nDuring my research internship at Sustainability Lab, IIT Gandhinagar, I co-authored SentinelKilnDB, accepted at NeurIPS 2025 – Datasets & Benchmarks Track, contributing to:\n\nSatellite imagery object detection covering 62,671 brick kilns\n\nDataset curation & benchmarking across 28 object detection architectures\n\nSelf-supervised learning (SimCLR, MoCo) and annotation tooling optimization\n\n\n\n\n\nFinLedger: Personal Accounting Platform – Self-hosted Next.js & PostgreSQL accounting platform that extracts structured financial records using configurable AI prompts (99.5% testing accuracy), with 20+ currency conversion, CSV/ZIP exports, and PDF invoice generation.\n\nCareerCraft – Full-stack AI career platform (React, TypeScript, Express.js, Node.js, Firebase, Google Gemini AI) delivering resume analysis, resume building, job matching, and cover-letter generation across 8 screens and 10 REST API endpoints.\n\n(For full project details, publications, and achievements, visit my website.)\n\n\n\n\nTechnical Skills: Generative AI, LLMs, Agentic AI, RAG, Machine Learning, Deep Learning, Computer Vision, Object Detection, NLP, System Design\n\nProgramming: Python, C++, C, SQL, JavaScript\n\nFrameworks & Libraries: LangChain, LangGraph, TensorFlow, PyTorch, Scikit-learn, Keras, NLTK, Transformers, NumPy, Pandas, React\n\nTools & Platforms: FastAPI, ChromaDB, Redis, SQLite, Docker, GitHub, Google Colab, Streamlit, Power BI, Label Studio, Linux\n\n\n\n\n\nMicrosoft HCLTech Agentic Frontier Hackathon Winner (2026)\n\nERS Champion Award and Innovator Award, HCLTech (2026)\n\nGoogle Professional Machine Learning Engineer & Gemini Enterprise Agent Platform Badges (2026)\n\nClaude Certified Architect – Professional Certification (2026)\n\nCertificate Program in Global Financial Markets, Future First (2025)\n\nMcKinsey Forward Program Certification (2025)\n\n\n\n\nYou can download my resume here: Jeet_Resume.pdf\n\n\n\n\nGitHub: github.com/jeetparab2512\n\nLinkedIn: linkedin.com/in/jeet-parab-54a253255\n\nEmail: jeetparab2512@gmail.com"
   },
   {
     "objectID": "readme.html#website",
@@ -18,21 +18,28 @@
     "href": "readme.html#about-me",
     "title": "Jeet Vishwas Parab – Personal Portfolio",
     "section": "",
-    "text": "I am currently a Technical Lead: Cloud & Data Engineer at HCLTech, with a passion for building scalable AI systems that solve real-world problems. My work intersects research and engineering, and I enjoy deploying enterprise-grade LLMs, optimizing them using RAG and model distillation, and integrating them with cloud platforms.\nDuring my research internship at Sustainability Lab, IIT Gandhinagar, I co-authored SentinelKilnDB, accepted at NeurIPS 2025 – Data & Benchmarks Track, contributing to:\n\nSatellite imagery object detection\n\nDataset curation & benchmarking\n\nActive learning workflow integration"
+    "text": "I am currently a Technical Lead – GenAI at HCLTech, with a passion for building scalable AI systems that solve real-world problems. My work intersects research and engineering, spanning agentic AI workflows (LangGraph, LangChain, hybrid RAG), enterprise supply-chain analytics (GCP GEAP, Databricks Genie), and 2D/3D computer vision pipelines (Meta SAM3, PointPillars, PV-RCNN, SECOND).\nDuring my research internship at Sustainability Lab, IIT Gandhinagar, I co-authored SentinelKilnDB, accepted at NeurIPS 2025 – Datasets & Benchmarks Track, contributing to:\n\nSatellite imagery object detection covering 62,671 brick kilns\n\nDataset curation & benchmarking across 28 object detection architectures\n\nSelf-supervised learning (SimCLR, MoCo) and annotation tooling optimization"
   },
   {
     "objectID": "readme.html#projects",
     "href": "readme.html#projects",
     "title": "Jeet Vishwas Parab – Personal Portfolio",
     "section": "",
-    "text": "LLM-Based Energy Monitoring System – NLP analytics pipeline answering natural language energy queries.\n\nSignature Verification System – Hybrid ML + OpenCV system achieving 0.92 precision/recall.\n\nCrime Monitoring System – REST-based application for managing and tracking crime reports.\n\nSentiment-Gender-Bias Analysis – Empirical study on gender bias in LLMs.\n\n(For full project details, visit my website.)"
+    "text": "FinLedger: Personal Accounting Platform – Self-hosted Next.js & PostgreSQL accounting platform that extracts structured financial records using configurable AI prompts (99.5% testing accuracy), with 20+ currency conversion, CSV/ZIP exports, and PDF invoice generation.\n\nCareerCraft – Full-stack AI career platform (React, TypeScript, Express.js, Node.js, Firebase, Google Gemini AI) delivering resume analysis, resume building, job matching, and cover-letter generation across 8 screens and 10 REST API endpoints.\n\n(For full project details, publications, and achievements, visit my website.)"
   },
   {
     "objectID": "readme.html#skills",
     "href": "readme.html#skills",
     "title": "Jeet Vishwas Parab – Personal Portfolio",
     "section": "",
-    "text": "Programming: Python, C++, C, SQL, PHP, JavaScript, HTML/CSS\n\nML/AI: PyTorch, TensorFlow, Scikit-learn, Hugging Face, Keras, NLTK\n\nTools & Platforms: Git, Docker, Linux, Power BI, Figma, Streamlit, Colab\n\nDomains: LLMs & NLP, Geospatial Analytics, System Design, Web Development"
+    "text": "Technical Skills: Generative AI, LLMs, Agentic AI, RAG, Machine Learning, Deep Learning, Computer Vision, Object Detection, NLP, System Design\n\nProgramming: Python, C++, C, SQL, JavaScript\n\nFrameworks & Libraries: LangChain, LangGraph, TensorFlow, PyTorch, Scikit-learn, Keras, NLTK, Transformers, NumPy, Pandas, React\n\nTools & Platforms: FastAPI, ChromaDB, Redis, SQLite, Docker, GitHub, Google Colab, Streamlit, Power BI, Label Studio, Linux"
+  },
+  {
+    "objectID": "readme.html#achievements-certifications",
+    "href": "readme.html#achievements-certifications",
+    "title": "Jeet Vishwas Parab – Personal Portfolio",
+    "section": "",
+    "text": "Microsoft HCLTech Agentic Frontier Hackathon Winner (2026)\n\nERS Champion Award and Innovator Award, HCLTech (2026)\n\nGoogle Professional Machine Learning Engineer & Gemini Enterprise Agent Platform Badges (2026)\n\nClaude Certified Architect – Professional Certification (2026)\n\nCertificate Program in Global Financial Markets, Future First (2025)\n\nMcKinsey Forward Program Certification (2025)"
   },
   {
     "objectID": "readme.html#resume",
@@ -46,48 +53,69 @@
     "href": "readme.html#contact",
     "title": "Jeet Vishwas Parab – Personal Portfolio",
     "section": "",
-    "text": "GitHub: github.com/Jeetuz"
+    "text": "GitHub: github.com/jeetparab2512\n\nLinkedIn: linkedin.com/in/jeet-parab-54a253255\n\nEmail: jeetparab2512@gmail.com"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Jeet Parab",
     "section": "",
-    "text": "Hi, I’m Jeet Parab, currently working as Technical Lead: Cloud and Data Engineer at HCLTech, with a passion for Machine Learning, LLMs, NLP, and Geospatial Analytics.\nI thrive at the intersection of research and engineering, building scalable AI systems that solve real-world problems.\nDuring my research internship at the Sustainability Lab, IIT Gandhinagar, I co-authored SentinelKilnDB (accepted at NeurIPS 2025, Data & Benchmarks Track), contributing to: - Satellite imagery object detection - Dataset curation & benchmarking - Active learning workflows integration\nAt HCLTech, I focus on deploying enterprise-grade LLMs, optimizing them with RAG and model distillation, and integrating them with cloud platforms for production-ready AI solutions."
+    "text": "Hi, I’m Jeet Parab, currently working as Technical Lead - GenAI at HCLTech, with a passion for Generative AI, Agentic AI, Computer Vision, Machine Learning, and Geospatial Analytics.\nI thrive at the intersection of research and engineering, building scalable AI systems that solve real-world problems.\nDuring my research internship at the Sustainability Lab, IIT Gandhinagar, I co-authored SentinelKilnDB (published at NeurIPS 2025, Datasets & Benchmarks Track), contributing to: - Satellite imagery object detection - Dataset curation & benchmarking across 28 architectures - Self-supervised learning & annotation tooling optimization\nAt HCLTech, I architect and deploy agentic AI workflows (LangGraph, LangChain, hybrid RAG), enterprise supply-chain analytics (GCP GEAP, Databricks Genie), 2D/3D computer vision pipelines (Meta SAM3, PointPillars, PV-RCNN, SECOND), and large-scale ML systems."
   },
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "Jeet Parab",
     "section": "Education",
-    "text": "Education\n\nB.Tech – Computer Science and Engineering Indian Institute of Information Technology, Surat Surat, Gujarat | 2021 – 2025\nCGPA: 9.03\nHigher Secondary Certificate (MSBSHSE) Pace Junior Science College, Thane Thane, Maharashtra | 2019 – 2021\nScore: 95.8%\nSecondary School Certificate (CBSE) D.A.V. Public School, Thane Thane, Maharashtra | 2007 – 2019\nScore: 96.6%"
+    "text": "Education\n\nBachelor of Technology in Computer Science and Engineering Indian Institute of Information Technology, Surat 2021 - 2025\nCGPA: 9.03\nRelevant Coursework: Artificial Intelligence, Machine Learning, Natural Language Processing, Database Management Systems, Cloud Computing, Big Data\nHigher Secondary Certificate (MSBSHSE) Pace Junior Science College, Thane 2019 - 2021\nScore: 95.8%\nSecondary School Certificate (CBSE) D.A.V. Public School, Thane 2007 - 2019\nScore: 96.6%"
   },
   {
     "objectID": "index.html#experience",
     "href": "index.html#experience",
     "title": "Jeet Parab",
     "section": "Experience",
-    "text": "Experience\n\n\nTechnical Lead – Cloud & Data Engineer\n\n\nHCLTech, Chennai, Tamil Nadu\n\n\nJul 2025 – Present\n\n\n\nDeploying and fine-tuning LLMs in enterprise workflows, advancing AI capabilities with RAG and model distillation.\n\n\nIntegrating AI solutions with cloud platforms to automate and optimize business processes.\n\n\nDelivering scalable, production-ready ML systems with cross-functional collaboration.\n\n\n\n\n\nResearch Intern\n\n\nSustainability Lab, IIT Gandhinagar\n\n\nJan 2025 – Jul 2025\n\n\n\nCo-author of SentinelKilnDB (NeurIPS 2025) under Prof. Nipun Batra & Rishabh Mondal.\n\n\nCurated a brick kiln detection dataset across South Asia using Sentinel-2 imagery.\n\n\nBenchmarked 28 detection models (e.g., DETR, Galileo, TerraMind).\n\n\nImproved performance with self-supervised learning (SimCLR, Jigsaw) and active learning.\n\n\nExpanded validated detections to 65,616 kilns across South Asia covering India, Nepal, Bangladesh, Afghanistan, and Pakistan.\n\n\n\n\n\nProject Intern\n\n\nProdware Solutions, Mumbai, Maharashtra\n\n\nJun 2024 – Jul 2024\n\n\n\nBuilt a multi-functional chatbot using Google Dialogflow & Gemini, reducing workflow time by ~60%.\n\n\nDesigned and implemented NLP pipelines for enterprise automation."
+    "text": "Experience\n\n\nTechnical Lead - GenAI\n\n\nHCLTech, Chennai, Tamil Nadu\n\n\nJul 2025 - Present\n\n\n\nDeveloping an SCM solution for a leading semiconductor client using GCP - GEAP, Databricks Genie, and Unity Catalog, integrating 6 data sources.\n\n\nArchitected an AI Triage and Log Analytics platform using LangGraph, LangChain, hybrid RAG, FastAPI, and React, automating failure classification and RCA while reducing manual effort by 60%.\n\n\nDeployed computer vision pipelines using Meta SAM3 for 2D road-scene detection and segmentation, alongside PointPillars, PV-RCNN, and SECOND for 3D point-cloud detection across 20,000 point clouds and 8 classes.\n\n\nDesigned an ML-based Test Case Prioritization framework for a leading telecom client, processing 180K test cases with over 85% accuracy across multiple frequency bands, operating systems, and device configurations.\n\n\n\n\n\nResearch Intern | NeurIPS D&B 2025 (Project Page · Paper)\n\n\nSustainability Lab, IIT Gandhinagar, Gandhinagar, Gujarat\n\n\nJan 2025 - Jul 2025\n\n\n\nCo-authored SentinelKilnDB under Prof. Nipun Batra, a large-scale South Asian brick kiln detection dataset and benchmark covering 62,671 brick kilns using Sentinel-2, ESRI Wayback, and Planet imagery.\n\n\nEvaluated 28 object detection architectures across YOLO, DETR, one-stage and two-stage detectors, and remote sensing foundation models, producing 65,616 validated detections.\n\n\nApplied SimCLR and Momentum Contrast self-supervised learning to the YOLOv11m-OBB pipeline and enhanced the lab’s Garuda annotation tool, reducing oriented bounding box validation time by 50%.\n\n\n\n\n\nProject Intern\n\n\nProdware Solutions, Thane, Maharashtra\n\n\nJun 2024 - Jul 2024\n\n\n\nBuilt a conversational chatbot using Google Dialogflow, Gemini, and NLP, handling over 3,000 user queries per week across 15 intent categories with 98.5% intent-recognition accuracy.\n\n\nConnected Gemini-generated queries to Oracle JDE, reducing human-in-the-loop processing time by approximately 60%."
   },
   {
     "objectID": "index.html#projects",
     "href": "index.html#projects",
     "title": "Jeet Parab",
     "section": "Projects",
-    "text": "Projects\n\nLLM-Based Energy Monitoring System – Analytics pipeline to answer natural language energy queries with 90%+ accuracy. Benchmarked five LLMs & optimized prompts. [Tech: PyTorch, Hugging Face, Streamlit]\nSignature Verification System – Hybrid ML + OpenCV system achieving precision/recall of 0.92 for user signature verification. [Tech: Scikit-learn, OpenCV]\nCrime Monitoring System – REST-based application with API integration for managing and tracking crime reports. [Tech: React, Node.js, AXIOS]\nSentiment-Gender-Bias Analysis – Empirical study on gender bias in LLMs, analyzing sentiment differences across gendered statements. [Tech: Python, NLTK, Transformers]"
+    "text": "Projects\n\n\nFinLedger: Personal Accounting Platform (GitHub)\n\n\nAI, Next.js, PostgreSQL, Prisma, Docker\n\n\n\nCreated a self-hosted accounting platform that extracts structured financial records from receipts, invoices, and transaction documents using configurable AI prompts, achieving 99.5% testing accuracy across 100 records.\n\n\nAdded spending categories, projects, custom fields, 20+ multi-currency conversion, CSV import/export, ZIP exports with attachments, and PDF invoice generation.\n\n\nConfigured PostgreSQL, Prisma, and Dockerized deployment to keep financial data and API credentials on user-controlled infrastructure.\n\n\n\n\n\nCareerCraft (GitHub)\n\n\nFull Stack, AI/ML: React, TypeScript, Vite, Tailwind CSS, Express.js, Node.js, Firebase, Google Gemini AI\n\n\n\nBuilt a full-stack AI career platform with React, TypeScript, Vite, Tailwind CSS, Express.js, and Node.js, delivering 4 AI-driven features (resume analysis, resume builder, job matching, cover-letter generation) across 8 screens.\n\n\nDesigned and shipped 10 REST API endpoints across 5 route groups, with PDF/DOCX resume parsing, Firebase ID-token verification middleware, and AI-powered ATS feedback and job-match scoring.\n\n\nIntegrated Firebase Authentication, Cloud Firestore, and Google Gemini AI to persist user resumes, analysis results, and match history behind secure, per-user accounts."
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "Jeet Parab",
+    "section": "Publications",
+    "text": "Publications\n\nSentinelKilnDB: A Large-Scale Dataset and Benchmark for OBB Brick Kiln Detection in South Asia Using Satellite Imagery NeurIPS 2025 (Datasets & Benchmarks), San Diego, USA Authors: Rishabh Mondal, Jeet Parab, Heer Kubadia, Shataxi Dubey, Shardul Junagade, Zeel B. Patel, Nipun Batra\nOpenReview Forum · Paper PDF · Project Page"
   },
   {
     "objectID": "index.html#skills",
     "href": "index.html#skills",
     "title": "Jeet Parab",
     "section": "Skills",
-    "text": "Skills\n\n\n\nProgramming Languages\n\n\n\nPython\n\n\nC++\n\n\nC\n\n\nSQL\n\n\nPHP\n\n\nJavaScript\n\n\nHTML / CSS\n\n\n\n\n\nMachine Learning & AI\n\n\n\nPyTorch, TensorFlow, Keras\n\n\nScikit-learn, NLTK\n\n\nHugging Face Transformers\n\n\nLLM Fine-tuning & RAG\n\n\nSelf-Supervised Learning\n\n\n\n\n\nTools & Platforms\n\n\n\nGit, Docker, Linux\n\n\nPower BI, Figma\n\n\nStreamlit, Colab\n\n\nCloud Platforms (AWS, GCP, Azure)\n\n\n\n\n\nDomains & Expertise\n\n\n\nLLMs & NLP\n\n\nGeospatial Analytics\n\n\nSystem Design & Architecture\n\n\nWeb Development\n\n\nDataset Curation & Benchmarking"
+    "text": "Skills\n\n\n\nTechnical Skills\n\n\n\nGenerative AI & LLMs\n\n\nAgentic AI & RAG\n\n\nMachine Learning & Deep Learning\n\n\nComputer Vision & Object Detection\n\n\nNatural Language Processing\n\n\nSystem Design\n\n\n\n\n\nProgramming Languages\n\n\n\nPython\n\n\nC++\n\n\nC\n\n\nSQL\n\n\nJavaScript\n\n\n\n\n\nFrameworks & Libraries\n\n\n\nLangChain, LangGraph\n\n\nPyTorch, TensorFlow, Keras\n\n\nScikit-learn, NLTK, Transformers\n\n\nNumPy, Pandas\n\n\nReact\n\n\n\n\n\nTools & Platforms\n\n\n\nFastAPI, ChromaDB, Redis, SQLite\n\n\nDocker, GitHub, Linux\n\n\nGoogle Colab, Streamlit\n\n\nPower BI, Label Studio"
+  },
+  {
+    "objectID": "index.html#leadership",
+    "href": "index.html#leadership",
+    "title": "Jeet Parab",
+    "section": "Leadership",
+    "text": "Leadership\n\nHosting Member, ACM Summer School: AI for Social Good, IIT Gandhinagar (2025)\nCore Member, Robotics Club, IIIT Surat (2023 - 2024)"
+  },
+  {
+    "objectID": "index.html#certifications-achievements",
+    "href": "index.html#certifications-achievements",
+    "title": "Jeet Parab",
+    "section": "Certifications & Achievements",
+    "text": "Certifications & Achievements\n\nMicrosoft HCLTech Agentic Frontier Hackathon Winner (2026)\nERS Champion Award and Innovator Award, HCLTech (2026)\nGoogle Professional Machine Learning Engineer and Gemini Enterprise Agent Platform Badges (2026)\nClaude Certified Architect - Professional Certification (2026)\nCertificate Program in Global Financial Markets, Future First (2025)\nMcKinsey Forward Program Certification (2025)"
   },
   {
     "objectID": "index.html#recent-updates",
     "href": "index.html#recent-updates",
     "title": "Jeet Parab",
     "section": "Recent Updates",
-    "text": "Recent Updates\n\n\n\n\n\n[Accepted · 2025]  SentinelKilnDB: A Large-Scale Dataset and Benchmark for OBB Brick Kiln Detection in South Asia Using Satellite Imagery   NeurIPS 2025 D&B Track .\n\n\n[Joined · Jul 2025] Joined HCLTech as Technical Lead, Cloud and Data Engineer.\n\n\n[Graduated · Jul 2025] Graduated from Indian Institute of Information Technology Surat."
+    "text": "Recent Updates\n\n\n\n\n\n[Ongoing · 2026] Currently doing FDE Trainings at Google.\n\n\n[Award · 2026] Won the Microsoft HCLTech Agentic Frontier Hackathon and received the ERS Champion & Innovator Awards at HCLTech.\n\n\n[Certified · 2026] Earned Claude Certified Architect - Professional and Google Professional ML Engineer & Gemini Enterprise Agent Platform credentials.\n\n\n[Accepted · 2025]  SentinelKilnDB: A Large-Scale Dataset and Benchmark for OBB Brick Kiln Detection in South Asia Using Satellite Imagery   NeurIPS 2025 D&B Track .\n\n\n[Joined · Jul 2025] Joined HCLTech as Technical Lead - GenAI.\n\n\n[Graduated · Jul 2025] Graduated from Indian Institute of Information Technology, Surat (B.Tech CSE, CGPA: 9.03)."
   }
 ]

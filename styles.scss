@@ -499,7 +499,7 @@ section.updates {
   margin: 2.5rem auto;
   padding: 0;
   box-sizing: border-box;
-  background: #fff; // main white page bg or transparent, matches rest
+  background: #fff;
   display: block;
 }
 
@@ -523,20 +523,19 @@ section.updates {
   width: 100%;
   border-radius: 1rem;
   padding: 1.5rem 2.1rem;
-  box-shadow: none;                     // Site cards typically have little/no shadow
-  background: #f7f8fa;                  // Matches other Quarto or info boxes
-  border: 1px solid #e4e6ef;            // Matches all cards' borders
-  color: #232b3b;
-  font-size: 1.08rem;
-  line-height: 1.7;
+  box-shadow: none;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.6;
 }
 
-/* Other elements unchanged */
 .u-card p {
-  margin-bottom: 0.95em;
-  margin-top: 0.7em;
-  font-size: 1.08rem;
-  color: #353c4b;
+  margin-bottom: 0.85em;
+  margin-top: 0.6em;
+  font-size: 0.95rem;
+  color: #374151;
 }
 
 .u-status-date {
@@ -544,11 +543,11 @@ section.updates {
   color: #2b8142;
   border-radius: 8px;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.85rem;
   border: 1px solid #8bce9a;
   margin-right: 0.75em;
   letter-spacing: 0.01em;
-  padding: 0.19em 0.95em;
+  padding: 0.15em 0.75em;
   display: inline-block;
 }
 .u-title {

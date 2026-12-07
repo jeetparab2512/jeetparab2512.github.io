@@ -23,84 +23,114 @@ about:
       href: mailto:jeetparab2512@gmail.com
 ---
 
-Hi, I’m **Jeet Parab**, currently working as **Technical Lead: Cloud and Data Engineer at HCLTech**, with a passion for **Machine Learning, LLMs, NLP, and Geospatial Analytics**.
+Hi, I’m **Jeet Parab**, currently working as **Technical Lead - GenAI at HCLTech**, with a passion for Generative AI, Agentic AI, Computer Vision, Machine Learning, and Geospatial Analytics.
 
-I thrive at the intersection of **research and engineering**, building scalable AI systems that solve real-world problems.
+I thrive at the intersection of research and engineering, building scalable AI systems that solve real-world problems.
 
-During my research internship at the **Sustainability Lab, IIT Gandhinagar**, I co-authored **SentinelKilnDB** (accepted at **NeurIPS 2025, Data & Benchmarks Track**), contributing to:
-- **Satellite imagery object detection**
-- **Dataset curation & benchmarking**
-- **Active learning workflows integration**
+During my research internship at the **Sustainability Lab, IIT Gandhinagar**, I co-authored **SentinelKilnDB** (published at **NeurIPS 2025, Datasets & Benchmarks Track**), contributing to:
+- Satellite imagery object detection
+- Dataset curation & benchmarking across 28 architectures
+- Self-supervised learning & annotation tooling optimization
 
-At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them with **RAG** and **model distillation**, and integrating them with **cloud platforms** for production-ready AI solutions.
+At **HCLTech**, I architect and deploy agentic AI workflows (LangGraph, LangChain, hybrid RAG), enterprise supply-chain analytics (GCP GEAP, Databricks Genie), 2D/3D computer vision pipelines (Meta SAM3, PointPillars, PV-RCNN, SECOND), and large-scale ML systems.
 
 ## Education
 
-- **B.Tech – Computer Science and Engineering**
-  *Indian Institute of Information Technology, Surat* Surat, Gujarat | 2021 – 2025  
-  CGPA: **9.03**
+- **Bachelor of Technology in Computer Science and Engineering**
+  *Indian Institute of Information Technology, Surat*
+  2021 - 2025  
+  CGPA: 9.03  
+  Relevant Coursework: Artificial Intelligence, Machine Learning, Natural Language Processing, Database Management Systems, Cloud Computing, Big Data
 
 - **Higher Secondary Certificate (MSBSHSE)**
-  *Pace Junior Science College, Thane* Thane, Maharashtra | 2019 – 2021  
-  Score: **95.8%**
+  *Pace Junior Science College, Thane*
+  2019 - 2021  
+  Score: 95.8%
 
 - **Secondary School Certificate (CBSE)**
-  *D.A.V. Public School, Thane* Thane, Maharashtra | 2007 – 2019  
-  Score: **96.6%**
+  *D.A.V. Public School, Thane*
+  2007 - 2019  
+  Score: 96.6%
 
 ## Experience
 
 <div class="experience-item">
-  <div class="experience-role">Technical Lead – Cloud & Data Engineer</div>
-  <div class="experience-company">HCLTech, Chennai, Tamil Nadu</div>
-  <div class="experience-dates">Jul 2025 – Present</div>
+  <div class="experience-role">Technical Lead - GenAI</div>
+  <div class="experience-company"><a href="https://www.hcltech.com/" target="_blank">HCLTech</a>, Chennai, Tamil Nadu</div>
+  <div class="experience-dates">Jul 2025 - Present</div>
   <ul>
-    <li>Deploying and fine-tuning <strong>LLMs in enterprise workflows</strong>, advancing AI capabilities with <strong>RAG</strong> and <strong>model distillation</strong>.</li>
-    <li>Integrating AI solutions with <strong>cloud platforms</strong> to automate and optimize business processes.</li>
-    <li>Delivering <strong>scalable, production-ready ML systems</strong> with cross-functional collaboration.</li>
+    <li>Developing an SCM solution for a leading semiconductor client using GCP - GEAP, Databricks Genie, and Unity Catalog, integrating 6 data sources.</li>
+    <li>Architected an AI Triage and Log Analytics platform using LangGraph, LangChain, hybrid RAG, FastAPI, and React, automating failure classification and RCA while reducing manual effort by 60%.</li>
+    <li>Deployed computer vision pipelines using Meta SAM3 for 2D road-scene detection and segmentation, alongside PointPillars, PV-RCNN, and SECOND for 3D point-cloud detection across 20,000 point clouds and 8 classes.</li>
+    <li>Designed an ML-based Test Case Prioritization framework for a leading telecom client, processing 180K test cases with over 85% accuracy across multiple frequency bands, operating systems, and device configurations.</li>
   </ul>
 </div>
 
 <div class="experience-item">
-  <div class="experience-role">Research Intern</div>
-  <div class="experience-company">Sustainability Lab, IIT Gandhinagar</div>
-  <div class="experience-dates">Jan 2025 – Jul 2025</div>
+  <div class="experience-role">Research Intern | NeurIPS D&B 2025 (<a href="https://sustainability-lab.github.io/sentinelkilndb/" target="_blank">Project Page</a> · <a href="https://openreview.net/pdf?id=efGzsxVSEC" target="_blank">Paper</a>)</div>
+  <div class="experience-company"><a href="https://sustainability-lab.github.io/" target="_blank">Sustainability Lab, IIT Gandhinagar</a>, Gandhinagar, Gujarat</div>
+  <div class="experience-dates">Jan 2025 - Jul 2025</div>
   <ul>
-    <li>Co-author of <strong>SentinelKilnDB (NeurIPS 2025)</strong> under Prof. Nipun Batra & Rishabh Mondal.</li>
-    <li>Curated a <strong>brick kiln detection dataset</strong> across South Asia using Sentinel-2 imagery.</li>
-    <li>Benchmarked <strong>28 detection models</strong> (e.g., DETR, Galileo, TerraMind).</li>
-    <li>Improved performance with <strong>self-supervised learning</strong> (SimCLR, Jigsaw) and <strong>active learning</strong>.</li>
-    <li>Expanded validated detections to <strong>65,616 kilns</strong> across South Asia covering India, Nepal, Bangladesh, Afghanistan, and Pakistan.</li>
+    <li>Co-authored SentinelKilnDB under <a href="https://nipunbatra.github.io/" target="_blank">Prof. Nipun Batra</a>, a large-scale South Asian brick kiln detection dataset and benchmark covering 62,671 brick kilns using Sentinel-2, ESRI Wayback, and Planet imagery.</li>
+    <li>Evaluated 28 object detection architectures across YOLO, DETR, one-stage and two-stage detectors, and remote sensing foundation models, producing 65,616 validated detections.</li>
+    <li>Applied SimCLR and Momentum Contrast self-supervised learning to the YOLOv11m-OBB pipeline and enhanced the lab’s Garuda annotation tool, reducing oriented bounding box validation time by 50%.</li>
   </ul>
 </div>
 
 <div class="experience-item">
   <div class="experience-role">Project Intern</div>
-  <div class="experience-company">Prodware Solutions, Mumbai, Maharashtra</div>
-  <div class="experience-dates">Jun 2024 – Jul 2024</div>
+  <div class="experience-company"><a href="https://www.prodwaresol.com/" target="_blank">Prodware Solutions</a>, Thane, Maharashtra</div>
+  <div class="experience-dates">Jun 2024 - Jul 2024</div>
   <ul>
-    <li>Built a <strong>multi-functional chatbot</strong> using <strong>Google Dialogflow & Gemini</strong>, reducing workflow time by ~60%.</li>
-    <li>Designed and implemented <strong>NLP pipelines</strong> for enterprise automation.</li>
+    <li>Built a conversational chatbot using Google Dialogflow, Gemini, and NLP, handling over 3,000 user queries per week across 15 intent categories with 98.5% intent-recognition accuracy.</li>
+    <li>Connected Gemini-generated queries to Oracle JDE, reducing human-in-the-loop processing time by approximately 60%.</li>
   </ul>
 </div>
 
 ## Projects
 
-- **LLM-Based Energy Monitoring System** – Analytics pipeline to answer natural language energy queries with **90%+ accuracy**. Benchmarked five LLMs & optimized prompts.
-  *[Tech: PyTorch, Hugging Face, Streamlit]*
+<div class="experience-item">
+  <div class="experience-role">FinLedger: Personal Accounting Platform (<a href="https://github.com/jeetparab2512/FinLedger" target="_blank">GitHub</a>)</div>
+  <div class="experience-company">AI, Next.js, PostgreSQL, Prisma, Docker</div>
+  <ul>
+    <li>Created a self-hosted accounting platform that extracts structured financial records from receipts, invoices, and transaction documents using configurable AI prompts, achieving 99.5% testing accuracy across 100 records.</li>
+    <li>Added spending categories, projects, custom fields, 20+ multi-currency conversion, CSV import/export, ZIP exports with attachments, and PDF invoice generation.</li>
+    <li>Configured PostgreSQL, Prisma, and Dockerized deployment to keep financial data and API credentials on user-controlled infrastructure.</li>
+  </ul>
+</div>
 
-- **Signature Verification System** – Hybrid ML + OpenCV system achieving **precision/recall of 0.92** for user signature verification.
-  *[Tech: Scikit-learn, OpenCV]*
+<div class="experience-item">
+  <div class="experience-role">CareerCraft (<a href="https://github.com/jeetparab2512/CareerCraft" target="_blank">GitHub</a>)</div>
+  <div class="experience-company">Full Stack, AI/ML: React, TypeScript, Vite, Tailwind CSS, Express.js, Node.js, Firebase, Google Gemini AI</div>
+  <ul>
+    <li>Built a full-stack AI career platform with React, TypeScript, Vite, Tailwind CSS, Express.js, and Node.js, delivering 4 AI-driven features (resume analysis, resume builder, job matching, cover-letter generation) across 8 screens.</li>
+    <li>Designed and shipped 10 REST API endpoints across 5 route groups, with PDF/DOCX resume parsing, Firebase ID-token verification middleware, and AI-powered ATS feedback and job-match scoring.</li>
+    <li>Integrated Firebase Authentication, Cloud Firestore, and Google Gemini AI to persist user resumes, analysis results, and match history behind secure, per-user accounts.</li>
+  </ul>
+</div>
 
-- **Crime Monitoring System** – REST-based application with API integration for managing and tracking crime reports.
-  *[Tech: React, Node.js, AXIOS]*
+## Publications
 
-- **Sentiment-Gender-Bias Analysis** – Empirical study on **gender bias in LLMs**, analyzing sentiment differences across gendered statements.
-  *[Tech: Python, NLTK, Transformers]*
+- **SentinelKilnDB: A Large-Scale Dataset and Benchmark for OBB Brick Kiln Detection in South Asia Using Satellite Imagery**
+  *NeurIPS 2025 (Datasets & Benchmarks), San Diego, USA*
+  Authors: Rishabh Mondal, **Jeet Parab**, Heer Kubadia, Shataxi Dubey, Shardul Junagade, Zeel B. Patel, Nipun Batra  
+  [OpenReview Forum](https://openreview.net/forum?id=efGzsxVSEC){target="_blank"} · [Paper PDF](https://openreview.net/pdf?id=efGzsxVSEC){target="_blank"} · [Project Page](https://sustainability-lab.github.io/sentinelkilndb/){target="_blank"}
 
 ## Skills
 
 ::: {.skills}
+<div>
+  <div class="skills-category">Technical Skills</div>
+  <ul>
+    <li>Generative AI &amp; LLMs</li>
+    <li>Agentic AI &amp; RAG</li>
+    <li>Machine Learning &amp; Deep Learning</li>
+    <li>Computer Vision &amp; Object Detection</li>
+    <li>Natural Language Processing</li>
+    <li>System Design</li>
+  </ul>
+</div>
+
 <div>
   <div class="skills-category">Programming Languages</div>
   <ul>
@@ -108,44 +138,45 @@ At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them 
     <li>C++</li>
     <li>C</li>
     <li>SQL</li>
-    <li>PHP</li>
     <li>JavaScript</li>
-    <li>HTML / CSS</li>
   </ul>
 </div>
 
 <div>
-  <div class="skills-category">Machine Learning & AI</div>
+  <div class="skills-category">Frameworks &amp; Libraries</div>
   <ul>
+    <li>LangChain, LangGraph</li>
     <li>PyTorch, TensorFlow, Keras</li>
-    <li>Scikit-learn, NLTK</li>
-    <li>Hugging Face Transformers</li>
-    <li>LLM Fine-tuning & RAG</li>
-    <li>Self-Supervised Learning</li>
+    <li>Scikit-learn, NLTK, Transformers</li>
+    <li>NumPy, Pandas</li>
+    <li>React</li>
   </ul>
 </div>
 
 <div>
-  <div class="skills-category">Tools & Platforms</div>
+  <div class="skills-category">Tools &amp; Platforms</div>
   <ul>
-    <li>Git, Docker, Linux</li>
-    <li>Power BI, Figma</li>
-    <li>Streamlit, Colab</li>
-    <li>Cloud Platforms (AWS, GCP, Azure)</li>
-  </ul>
-</div>
-
-<div>
-  <div class="skills-category">Domains & Expertise</div>
-  <ul>
-    <li>LLMs & NLP</li>
-    <li>Geospatial Analytics</li>
-    <li>System Design & Architecture</li>
-    <li>Web Development</li>
-    <li>Dataset Curation & Benchmarking</li>
+    <li>FastAPI, ChromaDB, Redis, SQLite</li>
+    <li>Docker, GitHub, Linux</li>
+    <li>Google Colab, Streamlit</li>
+    <li>Power BI, Label Studio</li>
   </ul>
 </div>
 :::
+
+## Leadership
+
+- **Hosting Member**, [ACM Summer School: AI for Social Good](https://sustainability-lab.github.io/acm-summer-2025/){target="_blank"}, IIT Gandhinagar (2025)
+- **Core Member**, Robotics Club, IIIT Surat (2023 - 2024)
+
+## Certifications & Achievements
+
+- [Microsoft HCLTech Agentic Frontier Hackathon Winner](https://www.credly.com/badges/21162c42-34ce-4b1e-a7c5-f3e0aec75037/public_url){target="_blank"} (2026)
+- [ERS Champion Award and Innovator Award, HCLTech](https://drive.google.com/drive/folders/1Eb3dmNAGMc7qyir0KKgSTufkc_Lvryql?usp=sharing){target="_blank"} (2026)
+- [Google Professional Machine Learning Engineer and Gemini Enterprise Agent Platform Badges](https://www.credly.com/users/jeet-parab.140fa8ed){target="_blank"} (2026)
+- [Claude Certified Architect - Professional Certification](https://www.credly.com/badges/205e2661-6cad-4002-9371-f67170562d4d/public_url){target="_blank"} (2026)
+- [Certificate Program in Global Financial Markets, Future First](https://credsverse.com/credentials/9cbe5132-cdd4-4260-a308-0b730a632c16){target="_blank"} (2025)
+- [McKinsey Forward Program Certification](https://www.credly.com/badges/dcfea0b9-29c6-4974-85c6-86b7c286aa4f/linked_in_profile){target="_blank"} (2025)
 
 ## Recent Updates
 
@@ -154,21 +185,33 @@ At **HCLTech**, I focus on deploying **enterprise-grade LLMs**, optimizing them 
     <li class="u-item">
       <article class="u-card">
         <p>
+          <span class="u-status-date">[Ongoing · 2026]</span>
+          Currently doing FDE Trainings at Google.
+        </p>
+        <p>
+          <span class="u-status-date">[Award · 2026]</span>
+          Won the <a class="u-title u-link" href="https://www.credly.com/badges/21162c42-34ce-4b1e-a7c5-f3e0aec75037/public_url" target="_blank">Microsoft HCLTech Agentic Frontier Hackathon</a> and received the <a class="u-title u-link" href="https://drive.google.com/drive/folders/1Eb3dmNAGMc7qyir0KKgSTufkc_Lvryql?usp=sharing" target="_blank">ERS Champion &amp; Innovator Awards</a> at HCLTech.
+        </p>
+        <p>
+          <span class="u-status-date">[Certified · 2026]</span>
+          Earned <a class="u-title u-link" href="https://www.credly.com/badges/205e2661-6cad-4002-9371-f67170562d4d/public_url" target="_blank">Claude Certified Architect - Professional</a> and <a class="u-title u-link" href="https://www.credly.com/users/jeet-parab.140fa8ed" target="_blank">Google Professional ML Engineer &amp; Gemini Enterprise Agent Platform</a> credentials.
+        </p>
+        <p>
           <span class="u-status-date">[Accepted · 2025]</span>
           <a class="u-title u-link" href="https://openreview.net/pdf?id=efGzsxVSEC" target="_blank">
             SentinelKilnDB: A Large-Scale Dataset and Benchmark for OBB Brick Kiln Detection in South Asia Using Satellite Imagery
           </a>
           <a class="u-pub neurips u-link" href="https://neurips.cc/Conferences/2025" target="_blank">
-            NeurIPS 2025 D&B Track
+            NeurIPS 2025 D&amp;B Track
           </a>.
         </p>
         <p>
           <span class="u-status-date">[Joined · Jul 2025]</span>
-          Joined HCLTech as Technical Lead, Cloud and Data Engineer.
+          Joined HCLTech as Technical Lead - GenAI.
         </p>
         <p>
           <span class="u-status-date">[Graduated · Jul 2025]</span>
-          Graduated from Indian Institute of Information Technology Surat.
+          Graduated from Indian Institute of Information Technology, Surat (B.Tech CSE, CGPA: 9.03).
         </p>
       </article>
     </li>

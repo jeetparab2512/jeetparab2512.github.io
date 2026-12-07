@@ -529,7 +529,7 @@ section.updates {
   padding: 0;
   box-sizing: border-box;
   display: block;
-  background: #121212;            // <--- MATCHES BODY/page global background
+  background: #121212;
 }
 
 .updates-timeline {
@@ -553,17 +553,17 @@ section.updates {
   border-radius: 1rem;
   padding: 1.5rem 2.1rem;
   box-shadow: none;
-  background: #1f1f1f;                    // Standard dark card background (matches .skills, .lab-cta)
+  background: #1f1f1f;
   border: 1px solid #2a2a2a;
   color: #e5e5e5;
-  font-size: 1.08rem;
-  line-height: 1.7;
+  font-size: 0.95rem;
+  line-height: 1.6;
 }
 
 .u-card p {
-  margin-bottom: 0.95em;
-  margin-top: 0.7em;
-  font-size: 1.08rem;
+  margin-bottom: 0.85em;
+  margin-top: 0.6em;
+  font-size: 0.95rem;
   color: #e5e5e5;
 }
 
@@ -572,11 +572,11 @@ section.updates {
   color: #81e399;
   border-radius: 8px;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.85rem;
   border: 1px solid #1fa164;
   margin-right: 0.75em;
   letter-spacing: 0.01em;
-  padding: 0.19em 0.95em;
+  padding: 0.15em 0.75em;
   display: inline-block;
 }
 
