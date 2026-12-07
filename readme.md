@@ -19,7 +19,7 @@ During my research internship at **Sustainability Lab, IIT Gandhinagar**, I co-a
 ## 🚀 Projects
 
 - **[FinLedger: Personal Accounting Platform](https://github.com/jeetparab2512/FinLedger)** – Self-hosted Next.js & PostgreSQL accounting platform that extracts structured financial records using configurable AI prompts (99.5% testing accuracy), with 20+ currency conversion, CSV/ZIP exports, and PDF invoice generation.  
-- **[CareerCraft](https://github.com/jeetparab2512/CareerCraft)** – Full-stack AI career platform (React, TypeScript, Express.js, Node.js, Firebase, Google Gemini AI) delivering resume analysis, resume building, job matching, and cover-letter generation across 8 screens and 10 REST API endpoints.  
+- **[CareerCraft](https://github.com/jeetparab2512/Career-Craft)** – Full-stack AI career platform (React, TypeScript, Express.js, Node.js, Firebase, Google Gemini AI) delivering resume analysis, resume building, job matching, and cover-letter generation across 8 screens and 10 REST API endpoints.  
 
 *(For full project details, publications, and achievements, visit my website.)*
 

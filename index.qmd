@@ -100,7 +100,7 @@ At **HCLTech**, I architect and deploy agentic AI workflows (LangGraph, LangChai
 </div>
 
 <div class="experience-item">
-  <div class="experience-role">CareerCraft (<a href="https://github.com/jeetparab2512/CareerCraft" target="_blank">GitHub</a>)</div>
+  <div class="experience-role">CareerCraft (<a href="https://github.com/jeetparab2512/Career-Craft" target="_blank">GitHub</a>)</div>
   <div class="experience-company">Full Stack, AI/ML: React, TypeScript, Vite, Tailwind CSS, Express.js, Node.js, Firebase, Google Gemini AI</div>
   <ul>
     <li>Built a full-stack AI career platform with React, TypeScript, Vite, Tailwind CSS, Express.js, and Node.js, delivering 4 AI-driven features (resume analysis, resume builder, job matching, cover-letter generation) across 8 screens.</li>
